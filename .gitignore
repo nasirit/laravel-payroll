@@ -14,6 +14,7 @@
 /auth.json
 /database/*.sqlite
 /database/*.sqlite-journal
+/LV/
 /node_modules
 /public/build
 /public/hot
